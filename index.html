@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Brochure - Pyongyang</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Playfair+Display:wght@700&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #ffffff;
+        }
+        
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .section-title {
+            border-left: 4px solid #b91c1c;
+            padding-left: 1rem;
+            margin-bottom: 1.5rem;
+            color: #1f2937;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+        }
+
+        .card {
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 1.5rem;
+            height: 100%;
+            transition: all 0.3s;
+        }
+
+        .card:hover {
+            border-color: #b91c1c;
+            background-color: #fffafb;
+        }
+
+        .price-tag {
+            color: #b91c1c;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        .text-justify {
+            text-align: justify;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8 text-gray-800">
+
+    <header class="text-center mb-12 border-b pb-8">
+        <p class="text-gray-500 text-sm mb-2 uppercase tracking-widest">Global Travel Destinations</p>
+        <h1 class="text-5xl md:text-6xl text-gray-900 mb-4">Pyongyang, North Korea</h1>
+        <p class="text-lg text-red-800 italic">"Explore the monumental heart of a mysterious nation"</p>
+    </header>
+
+    <div class="max-w-5xl mx-auto space-y-16">
+
+        <!-- 1. Presentation -->
+        <section>
+            <h2 class="section-title">Presentation: Discover the Unknown</h2>
+            <div class="bg-gray-50 p-8 rounded-2xl shadow-inner border border-gray-100">
+                <p class="text-xl leading-relaxed text-gray-700">
+                    Are you looking for an unforgettable adventure in a place like no other? Pyongyang is a stunning city where ancient tradition meets massive, grand architecture. As the most unique destination in Asia, it offers breathtaking monuments and a vibrant culture that remains untouched by the outside world. If you appreciate elegant design and a monumental atmosphere, you must visit this fascinating capital to see it with your own eyes.
+                </p>
+            </div>
+        </section>
+
+        <!-- 2. Place -->
+        <section class="flex flex-col md:flex-row justify-between items-center bg-red-50 p-6 rounded-xl">
+            <div>
+                <h2 class="section-title mb-0">Location</h2>
+                <p class="text-2xl mt-2"><span class="font-bold">Country:</span> North Korea (DPRK)</p>
+            </div>
+            <div class="text-right mt-4 md:mt-0">
+                <p class="text-sm text-gray-500 italic">Located in East Asia, along the Taedong River.</p>
+            </div>
+        </section>
+
+        <!-- 3. Tourist Attractions & Prices -->
+        <section>
+            <h2 class="section-title">Tourist Attractions & Excursions</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="card">
+                    <h3 class="font-bold text-lg mb-2">The Juche Tower</h3>
+                    <p class="text-sm text-gray-600 mb-4 text-justify">A stunning stone monument standing at 170 meters. From the observation deck, the view of the entire city and the river is absolutely breathtaking.</p>
+                    <p class="price-tag">Entry: €10.00</p>
+                </div>
+                <div class="card">
+                    <h3 class="font-bold text-lg mb-2">Mansudae Grand Monument</h3>
+                    <p class="text-sm text-gray-600 mb-4 text-justify">An elegant complex featuring enormous bronze statues. It is an unforgettable site where visitors learn about the local history and leaders.</p>
+                    <p class="price-tag">Entry: Included in guided tour</p>
+                </div>
+                <div class="card">
+                    <h3 class="font-bold text-lg mb-2">The Metro Museum</h3>
+                    <p class="text-sm text-gray-600 mb-4 text-justify">Visit the deepest metro system in the world. The stations are vibrant, filled with mosaics, and decorated like underground palaces.</p>
+                    <p class="price-tag">Entry: €5.00</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Food & Gastronomy -->
+        <section>
+            <h2 class="section-title">Food & Signature Restaurants</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="flex flex-col justify-center">
+                    <p class="text-gray-700 mb-4">North Korean gastronomy is elegant and focuses on fresh, local ingredients. You should definitely visit these places:</p>
+                    <ul class="space-y-4">
+                        <li class="border-b pb-2">
+                            <strong class="text-red-800 italic">Okryu-gwan:</strong> A vibrant and world-famous restaurant. It is best known for its unforgettable Cold Noodles (Naengmyeon), a dish you cannot miss.
+                        </li>
+                        <li class="border-b pb-2">
+                            <strong class="text-red-800 italic">Ryugyong Hotel:</strong> This stunning building offers a revolving restaurant with a luxury menu and a panoramic view of the skyline.
+                        </li>
+                        <li>
+                            <strong class="text-red-800 italic">Local Duck BBQ:</strong> An elegant dining experience where you cook fresh meat on a charcoal grill right at your table.
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-gray-100 rounded-3xl p-8 flex flex-col items-center justify-center text-center">
+                    <p class="text-gray-400 italic mb-2"></p>
+                    <p class="text-xs text-gray-500 px-4 text-justify">Pyongyang’s food culture is a blend of spicy, sour, and savory flavors that reflect its long history.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Fun Activities (Night time) & Dates -->
+        <section class="grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="section-title">Fun Activities (Night time)</h2>
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-red-800 text-white p-2 rounded-lg">🌙</div>
+                        <div>
+                            <p class="font-bold">Kaeson Youth Park</p>
+                            <p class="text-sm text-gray-600 text-justify">A vibrant amusement park that becomes stunning at night. It is full of neon lights and modern rides for an exciting evening.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="bg-red-800 text-white p-2 rounded-lg">🎭</div>
+                        <div>
+                            <p class="font-bold">Moranbong Acrobatics</p>
+                            <p class="text-sm text-gray-600 text-justify">An elegant and unforgettable circus performance featuring world-class acrobats and dancers in a grand theater.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h2 class="section-title">Important Dates</h2>
+                <div class="bg-white border-2 border-red-50 rounded-xl p-6 shadow-sm">
+                    <div class="mb-4">
+                        <p class="font-bold text-red-800">April 15th: Day of the Sun</p>
+                        <p class="text-sm text-gray-600">The biggest national holiday with stunning parades, mass dances, and floral exhibitions.</p>
+                    </div>
+                    <div>
+                        <p class="font-bold text-red-800">September 9th: National Day</p>
+                        <p class="text-sm text-gray-600">A vibrant celebration of the country's foundation featuring massive fireworks over the river.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer class="mt-20 border-t pt-8 text-center text-gray-400 text-xs">
+        <p>Homework Project: English Travel Brochure - Pyongyang Edition</p>
+    </footer>
+
+</body>
+</html>
